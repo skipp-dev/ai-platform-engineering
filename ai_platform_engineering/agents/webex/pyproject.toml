@@ -40,7 +40,7 @@ allow-direct-references = true
 agent_webex_a2a = "agent_webex.protocol_bindings.a2a_server:main"
 
 [tool.poetry.dependencies]
-uv = "^0.7.5"
+uv = "^0.9.6"
 
 [tool.poetry.group.dev.dependencies]
 ruff = "^0.11.11"
